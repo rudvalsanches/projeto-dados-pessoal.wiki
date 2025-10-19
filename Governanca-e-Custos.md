@@ -1,0 +1,1 @@
+monitoramento, lifecycle S3, IAM, CloudWatch, budget alerts
