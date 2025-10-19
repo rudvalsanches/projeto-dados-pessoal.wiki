@@ -1,0 +1,1 @@
+detalha fases, entregas e estimativas de esforço
