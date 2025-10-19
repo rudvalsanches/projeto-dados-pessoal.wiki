@@ -1,56 +1,51 @@
-# 📘 Visão Geral do Projeto
+# 📘 **Visão Geral do Projeto**  
 
-## 🧩 Contexto
-
-Usuários de finanças pessoais enfrentam dificuldade para consolidar informações financeiras dispersas (bancos, cartões, planilhas).  
-O **WalletWise Data Lakehouse** resolve esse problema ao centralizar, padronizar e enriquecer dados, gerando **insights, alertas e previsões**.
+## 🎯 **Objetivo Geral**
+Construir uma solução **end-to-end de engenharia de dados** para demonstrar domínio em arquitetura AWS, pipelines serverless, governança, machine learning e visualização de dados.
 
 ---
 
-## 🎯 Objetivos do Projeto
-
-1. Criar um *Lakehouse* na AWS para ingestão de 3 fontes distintas (API, arquivo e banco relacional).  
-2. Automatizar ingestão, processamento e catalogação.  
-3. Implementar governança e boas práticas de custo.  
-4. Construir dashboards Power BI conectados ao Athena.  
-5. Implementar modelos de **Machine Learning** para detecção de anomalias e previsão de gastos.  
-6. Documentar toda a arquitetura e pipelines utilizando TOGAF e C4 Model.
+## 🧩 **Contexto**
+Usuários de finanças pessoais têm dificuldade em consolidar informações dispersas — contas bancárias, cartões, planilhas — e extrair insights sobre seus hábitos de consumo.  
+O **WalletWise Data Lakehouse** resolve isso criando uma plataforma que centraliza, trata e analisa esses dados.  
 
 ---
 
-## 💡 Escopo e Stack Técnica
-
-| Categoria | Tecnologia |
-|------------|-------------|
-| Infraestrutura | Terraform |
-| Armazenamento | S3 |
-| Processamento | AWS Glue / Lambda |
-| Banco de Dados | RDS PostgreSQL |
-| Catalogação | Glue Catalog |
-| Consulta | Athena |
-| Machine Learning | SageMaker / Lambda |
-| Visualização | Power BI |
-| Monitoramento | CloudWatch |
-| CI/CD | GitHub Actions |
+## 🗺️ **Escopo do Projeto**
+| Tipo | Descrição |
+|------|------------|
+| **Domínio** | Finanças pessoais |
+| **Escopo Técnico** | Data Lakehouse AWS com ingestão, processamento, ML e dashboards |
+| **Objetivo Final** | Geração de KPIs e previsões financeiras |
+| **Nível de Maturidade** | Projeto portfólio com qualidade de produção |
 
 ---
 
-## 📊 Principais KPIs
-
-- **Savings Rate (SR)** = (Receitas – Despesas) / Receitas  
-- **Run Rate Mensal** (projeção até o fim do mês)  
-- **Desvio vs Meta por Categoria**  
-- **% de transações classificadas automaticamente**  
-- **Taxa de anomalias detectadas**  
-- **MAPE** da previsão de despesas (mês seguinte)
+## 🧱 **Camadas da Solução**
+| Camada | Descrição | Tecnologia |
+|---------|------------|-------------|
+| **Bronze** | Dados crus de APIs, CSVs e banco relacional | S3 |
+| **Silver** | Dados tratados e padronizados | Glue / PySpark |
+| **Gold** | Dados analíticos e enriquecidos | Athena / Parquet |
+| **Gold Enriched** | Dados pós-ML (previsões/anomalias) | SageMaker / Lambda |
 
 ---
 
-## 👥 Personas
+## 📊 **KPIs Principais**
+- 💰 **Savings Rate (SR)** = (Receitas – Despesas) / Receitas  
+- 📈 **Run Rate Mensal** – projeção de gastos até o fim do mês  
+- 🎯 **Desvio de Meta por Categoria** – diferença entre gasto e meta  
+- ⚠️ **Anomalias Detectadas** – % de gastos fora do padrão  
+- 🔮 **MAPE da Previsão** – acurácia da previsão de despesas  
 
-| Persona | Necessidade |
-|----------|--------------|
-| Usuário final | Visualizar gastos, metas e previsões |
-| Analista de dados | Consultar datasets e validar métricas |
-| Engenheiro de dados | Orquestrar pipelines e modelos ML |
+---
 
+## 💡 **Valor de Negócio**
+O sistema **WalletWise** permite que o usuário:  
+- Consolide suas finanças automaticamente;  
+- Veja insights e alertas sobre hábitos de consumo;  
+- Receba previsões de gastos futuros com base em seu histórico.  
+
+---
+
+> 🧠 *Essa visão representa o estágio “A” (Architecture Vision) do TOGAF — definindo claramente o problema e os objetivos estratégicos do projeto.*
