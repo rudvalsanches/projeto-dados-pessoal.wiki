@@ -1,0 +1,1 @@
+detalha ingestão, bronze/silver/gold, partições e triggers
