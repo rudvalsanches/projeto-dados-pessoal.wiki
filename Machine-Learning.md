@@ -1,1 +1,0 @@
-documenta casos de uso, features e outputs
