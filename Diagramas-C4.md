@@ -4,14 +4,37 @@ Os diagramas a seguir representam a arquitetura do projeto segundo o modelo **C4
 
 ---
 
-graph TD;
-A-->B;
-A-->C;
-B-->D;
-C-->D;
+```mermaid
+flowchart TD
+    %% Contexto geral do sistema
+    A[Usuário Final<br><small>Pessoa física que envia dados financeiros e consome dashboards</small>]
+    B[Analista de Dados<br><small>Consulta datasets e monitora KPIs</small>]
+    C[Engenheiro de Dados<br><small>Gerencia infraestrutura, pipelines e modelos</small>]
 
+    subgraph D[WalletWise Data Platform<br><small>Plataforma de dados na AWS</small>]
+        D1[S3 Data Lake]
+        D2[Glue / Lambda / RDS / SageMaker]
+        D3[Athena + Power BI Connector]
+    end
 
+    E[APIs Públicas<br><small>Indicadores Econômicos (BCB / ExchangeRate)</small>]
+    F[Power BI<br><small>Dashboards e KPIs</small>]
 
+    %% Relações
+    A -->|Envia extratos CSV / consulta dashboards| D
+    B -->|Consulta datasets e valida KPIs| D
+    C -->|Gerencia infraestrutura e automações| D
+    D -->|Coleta dados econômicos| E
+    D -->|Fornece datasets certificados| F
+
+    %% Estilos visuais
+    classDef person fill:#F3F3F3,stroke:#666,stroke-width:1px,color:#000;
+    classDef system fill:#9FC5E8,stroke:#3D85C6,stroke-width:1px,color:#000;
+    classDef external fill:#CCC,stroke:#888,stroke-width:1px,color:#000;
+
+    class A,B,C person;
+    class D system;
+    class E,F external;
 
 ## 🗺️ Nível 1 — Contexto (C1)
 
