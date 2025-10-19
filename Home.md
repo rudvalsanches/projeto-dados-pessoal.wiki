@@ -81,7 +81,7 @@ Este projeto segue o framework **TOGAF** de forma prática e simplificada, aplic
 ## 👨‍💻 **Autor**
 **Rudval Sanches**  
 Engenheiro de Dados e Arquiteto de Soluções  
-🔗 [LinkedIn](https://www.linkedin.com/in/rudvalsanches) • [GitHub](https://github.com/rudvalsanches)
+🔗 [LinkedIn](https://www.linkedin.com/in/rudval/) • [GitHub](https://github.com/rudvalsanches)
 
 ---
 
